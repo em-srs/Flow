@@ -113,9 +113,3 @@ Flow is more than just a GitHub clone—it's a showcase of advanced development 
 
 - Popular repositories Page
   ![Popular repositories Page](https://i.imghippo.com/files/goj3108dE.png)
-
----
-
-### Author
-
-Developed with passion by [Uday Thakur](https://github.com/thaku7469). Connect with me on [LinkedIn](www.linkedin.com/in/udaythakurindia) or check out my [portfolio](https://udaythakur.site/).
